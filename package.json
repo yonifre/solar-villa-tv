@@ -1,0 +1,17 @@
+{
+  "name": "solar-villa-tv",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Guest welcome screen with live Deye solar and battery status, for any TV. Runs on Cloudflare Workers.",
+  "license": "MIT",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "demo": "node scripts/setup.mjs && wrangler dev --var DEMO:1",
+    "dev": "node scripts/setup.mjs && wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy",
+    "links": "node scripts/links.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}

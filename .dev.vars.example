@@ -1,0 +1,11 @@
+# Only for running on your own computer (npm run dev). Copy to .dev.vars and fill in.
+# In the cloud these are stored with `npx wrangler secret put NAME`.
+DEYE_APP_ID=
+DEYE_APP_SECRET=
+DEYE_EMAIL=
+DEYE_PASSWORD=
+ADMIN_KEY=choose-a-long-random-text
+TV_KEY_MAIN=choose-another-long-random-text
+# Optional
+GUEST_API_KEY=
+ALERT_NTFY_URL=

@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "solar-villa-tv",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "preview_urls": false,
+  "triggers": { "crons": ["* * * * *"] },
+  // Paste the id printed by `npx wrangler d1 create solar-villa-tv`
+  "d1_databases": [{ "binding": "DB", "database_name": "solar-villa-tv", "database_id": "PASTE-YOUR-DATABASE-ID" }],
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "vars": {
+    // Europe / Asia / Africa: eu1. Americas: us1.
+    "DEYE_BASE_URL": "https://eu1-developer.deyecloud.com",
+    // Only needed if your Deye account has more than one station (plant).
+    "DEYE_STATION_ID": ""
+  }
+}

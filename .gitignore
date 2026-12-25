@@ -1,0 +1,17 @@
+node_modules/
+.wrangler/
+# private: your own settings, keys and links
+villa.config.js
+private-links.txt
+.dev.vars*
+.env*
+!.dev.vars.example
+# Android
+android-tv/local.properties
+android-tv/.gradle/
+android-tv/build/
+android-tv/app/build/
+*.apk
+*.jks
+*.keystore
+.DS_Store
